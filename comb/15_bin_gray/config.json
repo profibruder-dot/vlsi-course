@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "bin_gray",
+    "VERILOG_FILES": "dir::bin_gray.v",
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 10,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        100,
+        100
+    ]
+}

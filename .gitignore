@@ -1,0 +1,6 @@
+runs/
+*.out
+*.vcd
+*.svg
+*.cf
+results/

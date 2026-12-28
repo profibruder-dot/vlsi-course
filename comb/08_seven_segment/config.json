@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "seven_segment",
+    "VERILOG_FILES": "dir::seven_segment.v",
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 10,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        60,
+        60
+    ]
+}

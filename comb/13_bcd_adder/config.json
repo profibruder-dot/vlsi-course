@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "bcd_adder",
+    "VERILOG_FILES": "dir::bcd_adder.v",
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 10,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        100,
+        100
+    ]
+}

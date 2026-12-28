@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "full_adder_2ha",
+    "VERILOG_FILES": ["dir::half_adder.v", "dir::full_adder_2ha.v"],
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 10,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        60,
+        60
+    ]
+}

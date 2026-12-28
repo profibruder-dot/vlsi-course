@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "half_subtractor",
+    "VERILOG_FILES": "dir::half_subtractor.v",
+    "CLOCK_PORT": null,
+    "CLOCK_PERIOD": 10,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [
+        0,
+        0,
+        60,
+        60
+    ]
+}
