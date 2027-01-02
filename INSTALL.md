@@ -1,7 +1,5 @@
 # Lecture 0: Set up your PC for chip design
 
-**Say:** "Today we install everything needed to turn Verilog code into a chip layout. All tools are free. Go one step at a time, and do not skip the checks."
-
 ## What you need
 - Windows 10 or 11 with WSL2, or Ubuntu 22.04 or newer
 - 8 GB RAM or more
@@ -70,13 +68,11 @@ python3 -m venv ~/llvenv
 ~/llvenv/bin/pip install librelane
 ~/llvenv/bin/librelane --version
 ```
-**Say:** "venv is a separate box for Python packages, so they do not disturb the system."
 
 ## Step 6: Smoke test
 ```bash
 ~/llvenv/bin/librelane --dockerized --smoke-test
 ```
-This downloads several GB the first time. **Pause the recording.** At the end it should say the smoke test passed. Warnings are normal; errors are not.
 
 ## Step 7: First chip
 ```bash
@@ -155,7 +151,6 @@ make view
 
 ## Errors and fixes
 
-**Say:** "An error is normal. Read the first error line, fix one thing, and run again."
 
 | You see | Why | Fix |
 |---|---|---|
@@ -178,5 +173,3 @@ make view
 | `syntax error` in Verilog | Typing mistake | Check that line and the line above |
 | `make gds` fails | Many reasons | Scroll up to the first `ERROR` line |
 
-## Closing
-**Say:** "Your PC is ready. In the next video we start with the first circuit. If you get an error, write the error line in the comments."
