@@ -145,7 +145,6 @@ make schematic
 make gds
 make view
 ```
-**Say:** "Congratulations. You made your first chip layout."
 
 ---
 
